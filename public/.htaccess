@@ -1,0 +1,8 @@
+RewriteEngine On
+
+# Autoriser l'accès aux fichiers et dossiers existants (CSS, images…)
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Tout le reste → index.php (Front Controller)
+RewriteRule ^ index.php [QSA,L]

@@ -1,0 +1,11 @@
+parameters:
+    level: 5
+    paths:
+        - src
+    ignoreErrors:
+        - '#Variable \$cart might not be defined\.#'
+        - '#Variable \$produits might not be defined\.#'
+        - '#Variable \$produit might not be defined\.#'
+        - '#Variable \$viewFile might not be defined\.#'
+        - '#Offset .controller. does not exist on string\.#'
+        - '#Offset .action. does not exist on string\.#'
